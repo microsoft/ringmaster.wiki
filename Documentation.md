@@ -1,1 +1,0 @@
-Documentation in progress for Ringmaster. Please contact the owner [Francis Yan](https://francisyyan.org/) with any questions for now.
